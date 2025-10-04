@@ -1,0 +1,24 @@
+CAPI=2:
+
+name: ::bonfire-util:0
+
+filesets:
+  rtl:
+    file_type: vhdlSource
+    files:
+    - log2.vhd
+    - txt_util.vhd
+    - tb_uart_capture_tx.vhd
+
+targets:
+  default:
+    filesets:
+    - rtl
+ 
+provider:
+    name: github
+    user: bonfireprocessor
+    repo: bonfire-util
+    version: 99ed4f0
+
+

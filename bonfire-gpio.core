@@ -1,0 +1,38 @@
+CAPI=2:
+filesets:
+  rtl:
+    depend:
+    - ::bonfire-util:0
+    file_type: vhdlSource
+    files:
+    - bonfire_gpio.vhd
+    - gpio_bit.vhd
+  sim:
+    depend:
+    - ::bonfire-util:0
+    file_type: vhdlSource
+    files:
+    - sim_io_buffer.vhd
+    - tb_bonfire_gpio.vhd
+    
+name: ::bonfire-gpio:0
+targets:
+  default:
+    filesets:
+    - rtl
+  sim:
+    default_tool: ghdl
+    filesets:
+    - rtl
+    - sim
+    toplevel: tb_bonfire_gpio
+  synth:
+    filesets:
+    - rtl
+  
+  
+provider:
+    name: github
+    user: bonfireprocessor
+    repo: bonfire-gpio
+    version: 8e843cf
