@@ -7,7 +7,7 @@ To be used with FuseSoC.
 Install library local:
 
 ```
-git clone <....>
+git clone https://github.com/bonfireprocessor/bonfire-library.git
 fusesoc library add  --sync-type=local  bonfire-library ./bonfire-library
 ````
 
