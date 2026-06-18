@@ -38,5 +38,4 @@ provider:
     name: github
     user: bonfireprocessor
     repo: bonfire-soc-io
-    version: ce6c0a7
-
+    version: b49aef752475f322047165749abf7bec1fe9c732
